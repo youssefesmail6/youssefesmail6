@@ -6,6 +6,8 @@ I like understanding how things work under the hood, then using that to build so
 
 I've delivered **5+ freelance projects** that are live and used by real users.
 
+<img src="https://img.shields.io/badge/ITI%20Graduate-9--Month%20Open%20Source%20Program-C8102E?style=for-the-badge&labelColor=0B1220&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAzIDEgOWwxMSA2IDktNC45MVYxN2gyVjlMMTIgM3ptLTYgOS4xOHY0TDEyIDIwbDYtMy44MnYtNEwxMiAxNS41bC02LTMuMzJ6Ii8%2BPC9zdmc%2B" alt="ITI Graduate, 9-month Open Source program" />
+
 ### What I work on
 
 - **AI agents & LLMs**: multi-agent evaluation, a CV-review agent, RAG pipelines with pgvector and FAISS, and LLM features in production with streamed responses and token-usage tracking.
