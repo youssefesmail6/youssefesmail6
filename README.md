@@ -4,20 +4,14 @@
 
 I like understanding how things work under the hood, then using that to build software that stays fast and reliable when real users and real data arrive.
 
+I've delivered **5+ freelance projects** that are live and used by real users.
+
 ### What I work on
 
 - **AI agents & LLMs**: multi-agent evaluation, a CV-review agent, RAG pipelines with pgvector and FAISS, and LLM features in production with streamed responses and token-usage tracking.
 - **Scalable systems**: background workers and queues with Redis and BullMQ, concurrency and non-blocking I/O, resumable large-file imports, real-time features with Socket.IO, webhooks and server-sent events.
 - **Database internals**: schema design, indexing, transactions and row locks, migrations, and moving work into the database so it runs where the data lives (PostgreSQL, MongoDB, MySQL).
 - **Cloud & DevOps**: AWS (ECS, Lambda, RDS, S3, SQS, SNS) with Terraform, Docker, and CI/CD with GitHub Actions. AWS Certified Cloud Practitioner.
-
-### Featured projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [**Dalil**](https://github.com/ITI-OpenSource-Alex/Dalil) | Study-abroad platform with specialized AI agents. My part: the CV-review agent, the writing evaluation swarm, and the AWS infrastructure with Terraform. | Python · TypeScript · AWS · Terraform |
-| [**AskDocs AI**](https://github.com/youssefesmail6/ask-docs) | Company-docs assistant that answers from uploaded documents using RAG. | FastAPI · pgvector · PydanticAI · React |
-| [**AI Technical Interviewer**](https://github.com/youssefesmail6/ai-software-engineer-interviewer) | Mock technical interviews with RAG-based questions and AI evaluation of answers. | Python · LangChain · FAISS · Streamlit |
 
 ### Tech stack
 
@@ -31,4 +25,5 @@ I like understanding how things work under the hood, then using that to build so
 
 ### Connect
 
-<a href="https://www.linkedin.com/in/youssef-esmail-83b7a5221"><img src="https://img.shields.io/badge/LinkedIn-Youssef%20Esmail-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn: Youssef Esmail" /></a>
+<a href="https://youssef-esmail-portfolio-rose.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20work-2DD4BF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1220" alt="Portfolio: visit my work" /></a>
+<a href="https://www.linkedin.com/in/youssef-esmail-83b7a5221"><img src="https://img.shields.io/badge/LinkedIn-Youssef%20Esmail-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1220" alt="LinkedIn: Youssef Esmail" /></a>
